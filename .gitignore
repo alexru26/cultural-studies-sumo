@@ -1,0 +1,13 @@
+# Copyrighted course readings stay local
+sources/
+
+# Project notes and drafts stay local
+AGENTS.md
+CLAUDE.md
+PLAN.md
+TEXT.md
+archive/
+
+# Photo originals and design samples
+photo-candidates/
+design/
