@@ -12,3 +12,8 @@ archive/
 # Photo originals and design samples
 photo-candidates/
 design/
+
+# Local agent skills
+.agents/
+.claude/
+skills-lock.json
